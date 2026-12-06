@@ -28,14 +28,72 @@
 <br><br> 
 <b>email:</b>&nbsp&nbsp<input name="email" required size="22">
 <h1> Konto:</h1>
-     <b>Opis/Uwagi:</b>&nbsp&nbsp<input name="imie" rows="3" size="100">
+    <b>Opis/Uwagi:</b>
+<textarea name="opis" rows="5" cols="60"></textarea>
+<br><br>
 
-</TR> 
-</TABLE> 
-</form> 
-</body> 
-</html> 
+<b>Hasło:</b>
+<input type="password" name="haslo" size="22">
+
+<h1>Preferencje:</h1>
+
+<b>Płeć:</b>
+<input type="radio" name="plec" value="Kobieta"> Kobieta
+<input type="radio" name="plec" value="Mezczyzna"> Mężczyzna
+
+<br><br>
+
+<b>Zainteresowania:</b>
 <br>
-<A HREF="index.html"> wróć </A><br>
-    </body> 
-  </html>
+<input type="checkbox" name="sport"> Sport
+<input type="checkbox" name="ksiazki"> Książki
+<input type="checkbox" name="komputery"> Komputery
+<br>
+<input type="checkbox" name="inne"> Inne
+
+<h1>Ustawienia:</h1>
+
+<b>Kraj:</b>
+<select name="kraj">
+    <option>Polska</option>
+    <option>Niemcy</option>
+    <option>Anglia</option>
+    <option>Francja</option>
+</select>
+
+<br><br>
+
+<b>Język:</b>
+<br>
+<select name="jezyk" size="4">
+    <option>Polski</option>
+    <option>Angielski</option>
+    <option>Niemiecki</option>
+    <option>Francuski</option>
+</select>
+
+<br><br>
+
+<b>Autor:</b>
+<br>
+Szymon Lesner
+<br>
+ZG gr2
+
+<br><br>
+
+<input type="reset" value="WYCZYŚĆ">
+<input type="submit" value="WYŚLIJ">
+
+</td>
+</tr>
+</table>
+
+</form>
+
+<br>
+
+<a href="index.html">Wróć</a>
+
+</body>
+</html>
