@@ -26,20 +26,19 @@
 <br><br> 
 <b>Kod pocztowy*:</b>&nbsp&nbsp<input name="kod pocztowy" required size="22"> 
 <br><br> 
-<b>email:</b>&nbsp&nbsp<input name="email" required size="22">
+<b>email*:</b>&nbsp&nbsp<input name="email" required size="22">
 <h1> Konto:</h1>
     <b>Opis/Uwagi:</b>
 <textarea name="opis" rows="5" cols="60"></textarea>
 <br><br>
 
-<b>Hasło:</b>
-<input type="password" name="haslo" size="22">
+<b>Hasło:</b>&nbsp&nbsp<input type="password" name="haslo" required size="22">
 
 <h1>Preferencje:</h1>
 
-<b>Płeć:</b>
-<input type="radio" name="plec" value="Kobieta"> Kobieta
-<input type="radio" name="plec" value="Mezczyzna"> Mężczyzna
+<b>Płeć*:</b>&nbsp&nbsp
+<input type="radio" name="plec" required value="Kobieta"> Kobieta
+<input type="radio" name="plec" required value="Mezczyzna"> Mężczyzna
 
 <br><br>
 
@@ -53,8 +52,8 @@
 
 <h1>Ustawienia:</h1>
 
-<b>Kraj:</b>
-<select name="kraj">
+<b>Kraj*:</b>&nbsp&nbsp
+<select required name="kraj">
     <option>Polska</option>
     <option>Niemcy</option>
     <option>Anglia</option>
@@ -63,9 +62,9 @@
 
 <br><br>
 
-<b>Język:</b>
+<b>Język*:</b>&nbsp&nbsp
 <br>
-<select name="jezyk" size="4">
+<select name="jezyk" required size="4">
     <option>Polski</option>
     <option>Angielski</option>
     <option>Niemiecki</option>
@@ -76,8 +75,8 @@
 
 <br><br>
 
-<input type="reset" value="WYCZYŚĆ">
 <input type="submit" value="WYŚLIJ">
+<input type="reset" value="WYCZYŚĆ">
 
 </td>
 </tr>
